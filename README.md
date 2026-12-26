@@ -12,6 +12,8 @@ command.
 It writes real braille, at the size braille books use, so a student can print
 their own name and read it.
 
+Check the latest release to download the app on Windows.
+
 ---
 
 ## Two ways of working
