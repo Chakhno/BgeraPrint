@@ -1,6 +1,6 @@
 # BgeraPrint
 
-3D modelling and 3D printing for students who cannot see the screen.
+3D modelling and 3D printing application for visually impaired and low-vision students.
 
 Everything is typed or chosen with the arrow keys, and everything is spoken
 back. A student describes a shape in plain words — `cube`, `width 30` — or
